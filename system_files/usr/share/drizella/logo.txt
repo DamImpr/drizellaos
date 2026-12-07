@@ -1,9 +1,9 @@
- ████████▄       ▄██████▄    ▄██████▄
- ███▀▀▀▀███▄    ███▀▀▀▀███  ███▀▀▀▀▀▀
- ███      ▀███  ███    ███  ███▄▄▄▄▄
- ███       ███  ███    ███   ▀▀▀▀▀███▄
- ███       ███  ███    ███        ▀███
- ███       ███  ███    ███  ▄▄▄▄▄▄███
- ███      ▄███  ███▄▄▄▄███  ███▄▄▄███▀
- ███▄▄▄▄███▀     ▀██████▀    ▀█████▀
- ████████▀
+$1  :oooooolc;.       .;clooooolc;.     .;clooooolc;.
+$1  :ooooooooooo:.   .cooooooooooc.   :ooooooooooooc
+$1  :oooo;'  .;oooo: :oooo;'  ';oooo: :oooo:.    .';;
+$1  :oooo'     .oooo oooo:      :oooo :ooooo:,.
+$1  :oooo'     .oooo oooo:      :oooo  .:ooooooolc;.
+$1  :oooo'     .oooo oooo:      :oooo    .';:cloooooo:
+$1  :oooo;'  .;oooo: :oooo;'  ';oooo: .;;,.    .:oooo:
+$1  :ooooooooooo:.   .cooooooooooc.   :ooooooooooooc
+$1  :oooooolc;.       .;clooooolc;.     .;clooooolc;.
