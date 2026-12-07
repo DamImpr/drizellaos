@@ -180,6 +180,13 @@ dnf5 install -y --skip-unavailable \
     firefox \
     fira-code-fonts
 
+# On ostree/bootc PackageKit never starts (ConditionPathExists=!/run/ostree-booted).
+# Remove Discover's PackageKit backend and offline updates, which depend on it.
+# The Flatpak backend and the update notifier stay.
+dnf5 remove -y plasma-discover-packagekit plasma-discover-offline-updates
+# Fail the build if the removal also took out Discover or its Flatpak backend
+rpm -q plasma-discover plasma-discover-flatpak
+
 ########################################
 # 5. Virtualizzazione: libvirt + QEMU/KVM + virt-manager
 ########################################
