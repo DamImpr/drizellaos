@@ -193,6 +193,7 @@ rpm -q plasma-discover plasma-discover-flatpak
 dnf5 install -y \
     qemu-kvm \
     libvirt \
+    libvirt-daemon-config-network \
     virt-manager \
     virt-install \
     virt-viewer \
@@ -216,7 +217,7 @@ systemctl enable bluetooth.service
 systemctl enable power-profiles-daemon.service
 systemctl enable NetworkManager.service
 # libvirt modulare (default su Fedora): attivazione via socket
-for d in virtqemud virtnetworkd virtstoraged virtnodedevd virtsecretd virtinterfaced virtnwfilterd; do
+for d in virtqemud virtnetworkd virtstoraged virtnodedevd virtsecretd virtinterfaced virtnwfilterd virtlogd virtlockd; do
     systemctl enable "${d}.socket"
 done
 # Homebrew (file copiati dal Containerfile): brew-setup lo estrae in /home/linuxbrew
