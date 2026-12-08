@@ -200,6 +200,23 @@ dnf5 install -y \
     edk2-ovmf \
     swtpm
 
+# Polkit: the file name is deliberately different from 50-libvirt.rules, because that
+# file belongs to the libvirt package and would overwrite ours. On ostree/bootc the
+# user is not in the libvirt group, so we authorize the wheel group instead.
+mkdir -p /usr/share/polkit-1/rules.d
+cat > /usr/share/polkit-1/rules.d/49-libvirt-wheel.rules <<'EOF'
+polkit.addRule(function(action, subject) {
+    if (action.id == "org.libvirt.unix.manage" &&
+        subject.isInGroup("wheel")) {
+        return polkit.Result.YES;
+    }
+});
+EOF
+chmod 0644 /usr/share/polkit-1/rules.d/49-libvirt-wheel.rules
+
+# Fail the build if the rule is missing or does not authorize wheel
+grep -q 'isInGroup("wheel")' /usr/share/polkit-1/rules.d/49-libvirt-wheel.rules
+
 ########################################
 # 6. Servizi
 ########################################
