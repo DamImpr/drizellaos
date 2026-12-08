@@ -187,6 +187,11 @@ dnf5 remove -y plasma-discover-packagekit plasma-discover-offline-updates
 # Fail the build if the removal also took out Discover or its Flatpak backend
 rpm -q plasma-discover plasma-discover-flatpak
 
+# OpenVPN and WireGuard CLI clients: provide /sbin/openvpn and wg/wg-quick for CLI use
+dnf5 install -y \
+    openvpn \
+    wireguard-tools
+
 ########################################
 # 5. Virtualizzazione: libvirt + QEMU/KVM + virt-manager
 ########################################
